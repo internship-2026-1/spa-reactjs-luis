@@ -1,0 +1,146 @@
+.checkout-page {
+  display: grid;
+  gap: 1.5rem;
+  padding: 40px 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.checkout-page__header {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.checkout-page__body {
+  display: grid;
+  gap: 1.5rem;
+  grid-template-columns: 1.5fr 0.9fr;
+}
+
+.checkout-page__panel,
+.checkout-page__summary {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 1rem;
+  padding: 1.5rem;
+}
+
+.checkout-summary__items {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.checkout-summary__item {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.875rem;
+  color: #6b7280;
+}
+
+.checkout-page__steps {
+  display: flex;
+  gap: 0.75rem;
+  margin-bottom: 1rem;
+}
+
+.checkout-page__step {
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  border: 1px solid #d1d5db;
+  color: #4b5563;
+}
+
+.checkout-page__step--active {
+  background: #2563eb;
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.checkout-form {
+  display: grid;
+  gap: 1rem;
+}
+
+.checkout-form label {
+  display: grid;
+  gap: 0.5rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.checkout-form input {
+  width: 100%;
+  padding: 0.85rem 1rem;
+  border-radius: 0.75rem;
+  border: 1px solid #d1d5db;
+}
+
+.checkout-form__grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.checkout-shipping-options {
+  display: grid;
+  gap: 0.75rem;
+}
+
+.checkout-shipping-option {
+  display: grid;
+  gap: 0.25rem;
+  padding: 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 1rem;
+  background: #f8fafc;
+  text-align: left;
+  cursor: pointer;
+}
+
+.checkout-shipping-option--active {
+  border-color: #2563eb;
+  background: #eff6ff;
+}
+
+.checkout-page__actions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  align-items: center;
+  margin-top: 1.25rem;
+}
+
+.checkout-page__link {
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: 600;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+}
+
+.checkout-summary__row,
+.checkout-summary__total {
+  display: flex;
+  justify-content: space-between;
+  gap: 0.5rem;
+  padding: 12px 0;
+  border-bottom: 1px solid #f3f4f6;
+}
+
+.checkout-summary__total {
+  margin-top: 1rem;
+  font-size: 1.25rem;
+  font-weight: 700;
+  border-bottom: none;
+  padding-top: 16px;
+  border-top: 2px solid #e5e7eb;
+}
+
+.checkout-page__notice {
+  margin-top: 1rem;
+  color: #6b7280;
+}

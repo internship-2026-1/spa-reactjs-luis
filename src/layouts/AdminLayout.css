@@ -1,0 +1,134 @@
+/* ── Admin Layout ── */
+
+.admin-layout {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.admin-layout__content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Admin Navbar ── */
+
+.admin-navbar {
+  height: 60px;
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.admin-navbar__container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  height: 100%;
+}
+
+.admin-navbar__brand {
+  margin-right: 16px;
+}
+
+.admin-navbar__brand-btn {
+  background: none;
+  border: none;
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: #1f2937;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.admin-navbar__brand-btn:hover {
+  opacity: 0.8;
+}
+
+.admin-navbar__nav {
+  flex: 1;
+}
+
+.admin-navbar__links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 2px;
+}
+
+.admin-navbar__link {
+  display: block;
+  text-decoration: none;
+  color: #6b7280;
+  font-size: 13.5px;
+  font-weight: 500;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  white-space: nowrap;
+  transition: background 0.15s, color 0.15s;
+}
+
+.admin-navbar__link:hover {
+  background: #f3f4f6;
+  color: #1f2937;
+}
+
+.admin-navbar__link--active {
+  background: #f3f4f6;
+  color: #0056c3;
+  font-weight: 600;
+}
+
+.admin-navbar__actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.admin-navbar__modes {
+  display: flex;
+}
+
+.admin-navbar__mode-btn {
+  background: none;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #1f2937;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.admin-navbar__mode-btn:hover {
+  background: #f3f4f6;
+}
+
+.admin-navbar__logout-btn {
+  background: none;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  padding: 5px 12px;
+  font-size: 13px;
+  font-weight: 500;
+  color: #dc2626;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.admin-navbar__logout-btn:hover {
+  background: #fef2f2;
+}

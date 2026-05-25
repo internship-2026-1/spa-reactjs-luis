@@ -1,0 +1,12 @@
+.public-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  color: #1f2937;
+}
+
+.public-layout__content {
+  flex: 1;
+  width: 100%;
+}

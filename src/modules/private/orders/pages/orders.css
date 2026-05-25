@@ -1,0 +1,54 @@
+.orders__badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+.orders__detail-grid {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  margin-top: 1rem;
+}
+
+.orders__detail-label {
+  margin: 0;
+  color: #6b7280;
+  font-size: 0.85rem;
+}
+
+.orders__detail-value {
+  margin: 0.25rem 0 0;
+  font-weight: 600;
+}
+
+.action-cell {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.action-btn {
+  border: none;
+  color: #111827;
+  cursor: pointer;
+  border-radius: 999px;
+  padding: 0.55rem 0.9rem;
+  background: #e5e7eb;
+  transition: background 0.2s ease;
+}
+
+.action-btn:hover {
+  background: #d1d5db;
+}
+
+.action-btn--edit {
+  background: #c7d2fe;
+}
+
+.action-btn--edit:hover {
+  background: #a5b4fc;
+}

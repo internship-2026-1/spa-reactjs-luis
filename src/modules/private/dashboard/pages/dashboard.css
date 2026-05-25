@@ -1,0 +1,215 @@
+/* ── Dashboard Admin ── */
+
+.adm {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 72rem;
+  margin: 0 auto;
+  padding: 0.25rem 0 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+}
+
+/* ── Header ── */
+.adm__header {
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid #e5e7eb;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.adm__eyebrow {
+  margin: 0 0 0.25rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: #6b7280;
+}
+
+.adm__title {
+  margin: 0 0 0.35rem;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #111827;
+}
+
+.adm__subtitle {
+  margin: 0;
+  font-size: 0.9rem;
+  color: #6b7280;
+}
+
+.adm__logout-btn {
+  flex-shrink: 0;
+  padding: 6px 14px;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  background: #fff;
+  font-size: 13px;
+  font-weight: 500;
+  color: #111827;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.adm__logout-btn:hover {
+  background: #f3f4f6;
+}
+
+/* ── Stats ── */
+.adm__stats {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+  gap: 1rem;
+}
+
+.adm__stat {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  padding: 1.25rem 1.5rem 1.4rem;
+  border-radius: 10px;
+  border: 1px solid #e5e7eb;
+  background: #fff;
+  text-decoration: none;
+  position: relative;
+  overflow: hidden;
+  transition: box-shadow 0.15s, transform 0.15s;
+}
+
+.adm__stat:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  transform: translateY(-1px);
+}
+
+.adm__stat::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 4px;
+  height: 100%;
+  border-radius: 10px 0 0 10px;
+}
+
+.adm__stat--blue::before   { background: #0056c3; }
+.adm__stat--purple::before { background: #7c3aed; }
+.adm__stat--orange::before { background: #ea580c; }
+.adm__stat--green::before  { background: #16a34a; }
+
+.adm__stat-value {
+  font-size: 2rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #111827;
+  line-height: 1;
+}
+
+.adm__stat-label {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #111827;
+  margin-top: 0.35rem;
+}
+
+.adm__stat-sub {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+/* ── Section ── */
+.adm__section {
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.adm__section-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1rem 1.25rem 0.875rem;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.adm__section-title {
+  margin: 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: #111827;
+}
+
+.adm__section-link {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #0056c3;
+  text-decoration: none;
+}
+
+.adm__section-link:hover {
+  text-decoration: underline;
+}
+
+/* ── Table ── */
+.adm__table-wrap {
+  overflow-x: auto;
+}
+
+.adm__table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.8375rem;
+}
+
+.adm__table thead tr {
+  background: #f9fafb;
+}
+
+.adm__table th {
+  padding: 10px 16px;
+  text-align: left;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: #6b7280;
+  white-space: nowrap;
+}
+
+.adm__table td {
+  padding: 11px 16px;
+  border-top: 1px solid #e5e7eb;
+  color: #111827;
+  white-space: nowrap;
+}
+
+.adm__table tbody tr:hover td {
+  background: #f9fafb;
+}
+
+.adm__table-id {
+  font-family: monospace;
+  font-size: 0.8125rem;
+  color: #6b7280;
+}
+
+/* ── Badges ── */
+.adm__badge {
+  display: inline-block;
+  padding: 3px 9px;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.adm__badge--success { background: #dcfce7; color: #15803d; }
+.adm__badge--info    { background: #dbeafe; color: #1d4ed8; }
+.adm__badge--warning { background: #fef3c7; color: #b45309; }
+.adm__badge--neutral { background: #f3f4f6; color: #6b7280; }
+.adm__badge--danger  { background: #fee2e2; color: #dc2626; }

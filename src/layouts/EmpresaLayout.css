@@ -1,0 +1,9 @@
+.empresa-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.empresa-layout__content {
+  flex: 1;
+}

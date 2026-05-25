@@ -1,0 +1,22 @@
+.empresa-dashboard {
+  padding: 24px;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.empresa-dashboard__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 32px;
+}
+
+.empresa-dashboard__actions {
+  display: flex;
+  gap: 16px;
+  margin-bottom: 32px;
+}
+
+.empresa-dashboard__section {
+  margin-top: 32px;
+}

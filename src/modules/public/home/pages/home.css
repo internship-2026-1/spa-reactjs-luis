@@ -1,0 +1,258 @@
+/* Home Page Styles */
+
+.home-page {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  background: white;
+}
+
+.home-page__container {
+  max-width: 1200px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+/* ── Hero Section ── */
+.home-page__hero {
+  background: linear-gradient(135deg, #f0f0f0 0%, #e8e8e8 100%);
+  padding: 4rem 1.5rem;
+  margin: 2rem auto;
+  border-radius: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 3rem;
+  align-items: center;
+  max-width: 1200px;
+  width: 100%;
+}
+
+.home-page__hero-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.home-page__badge {
+  display: inline-block;
+  background-color: #0056c3;
+  color: white;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  font-weight: 600;
+  font-size: 0.875rem;
+  width: fit-content;
+  letter-spacing: 0.5px;
+}
+
+.home-page__hero-title {
+  font-size: 3rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #000;
+  margin: 0;
+}
+
+.home-page__hero-description {
+  font-size: 1.125rem;
+  color: #333;
+  line-height: 1.6;
+  margin: 0;
+}
+
+.home-page__hero-btn {
+  width: fit-content;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+.home-page__hero-visual {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 300px;
+}
+
+.home-page__visual-box {
+  background-color: #1a1a1a;
+  width: 100%;
+  height: 280px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  position: relative;
+}
+
+.home-page__hero-image {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  object-position: center;
+  filter: drop-shadow(0 0 20px rgba(0, 212, 255, 0.3));
+  transition: transform 0.3s ease;
+}
+
+.home-page__visual-box:hover .home-page__hero-image {
+  transform: scale(1.05);
+}
+
+/* ── Categorías ── */
+.home-page__categories {
+  border-bottom: 1px solid #eee;
+  padding: 2rem 0;
+  margin: 2rem 0;
+}
+
+.home-page__categories .home-page__container {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+}
+
+.home-page__category-btn {
+  background: none;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #666;
+  cursor: pointer;
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+.home-page__category-btn:hover {
+  background-color: #f0f0f0;
+  color: #333;
+}
+
+.home-page__category-btn.active {
+  background-color: #0056c3;
+  color: white;
+}
+
+.home-page__sort {
+  margin-left: auto;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.home-page__sort span {
+  font-weight: 600;
+  color: #333;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* ── Productos Grid ── */
+.home-page__products {
+  padding: 2rem 0;
+}
+
+.home-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 1.5rem;
+  width: 100%;
+}
+
+/* ── Features Section ── */
+.home-page__features-section {
+  background: #f9f9f9;
+  padding: 4rem 1.5rem;
+  margin-top: 3rem;
+}
+
+.home-page__features-title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 3rem;
+  color: #000;
+}
+
+.home-page__features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 2rem;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.home-page__info-icon {
+  width: 48px;
+  height: 48px;
+  margin-bottom: 1rem;
+}
+
+.home-page__feature {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  text-align: center;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  transition: box-shadow 0.3s ease;
+}
+
+.home-page__feature:hover {
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.home-page__feature-icon {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.home-page__feature p {
+  margin: 0.5rem 0;
+}
+
+/* ── Responsive ── */
+@media (max-width: 768px) {
+  .home-page__hero {
+    grid-template-columns: 1fr;
+    padding: 2rem 1.5rem;
+    gap: 2rem;
+  }
+
+  .home-page__hero-title {
+    font-size: 2rem;
+  }
+
+  .home-page__hero-description {
+    font-size: 1rem;
+  }
+
+  .home-page__grid {
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 1rem;
+  }
+
+  .home-page__categories .home-page__container {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .home-page__category-btn {
+    width: 100%;
+    text-align: left;
+  }
+
+  .home-page__sort {
+    margin-left: 0;
+    margin-top: 1rem;
+  }
+
+  .home-page__features {
+    grid-template-columns: 1fr;
+  }
+
+  .home-page__features-title {
+    font-size: 1.5rem;
+  }
+}

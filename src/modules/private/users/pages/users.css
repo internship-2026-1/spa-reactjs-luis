@@ -1,0 +1,13 @@
+.users__btn {
+  border: none;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  color: #ffffff;
+  background-color: #2563eb;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.users__btn:hover {
+  background-color: #1d4ed8;
+}

@@ -1,0 +1,12 @@
+.cliente-layout {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: #f5f6f8;
+  color: #191c1e;
+}
+
+.cliente-layout__content {
+  flex: 1;
+  width: 100%;
+}
